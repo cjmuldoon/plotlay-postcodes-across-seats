@@ -1,0 +1,944 @@
+{
+ "federal": {
+  "set": "au-ced-2024",
+  "postcodes": 2657,
+  "wholly": 2079,
+  "share": 78.2,
+  "people": 25365506,
+  "people_split": 10444983,
+  "people_split_pct": 41.2,
+  "three_or_more": 83,
+  "by_state": {
+   "NSW": {
+    "postcodes": 622,
+    "wholly": 438,
+    "share": 70.4,
+    "people": 8058541,
+    "people_split": 3859411,
+    "people_split_pct": 47.9
+   },
+   "VIC": {
+    "postcodes": 694,
+    "wholly": 532,
+    "share": 76.7,
+    "people": 6493831,
+    "people_split": 2510687,
+    "people_split_pct": 38.7
+   },
+   "QLD": {
+    "postcodes": 434,
+    "wholly": 325,
+    "share": 74.9,
+    "people": 5141003,
+    "people_split": 2472607,
+    "people_split_pct": 48.1
+   },
+   "SA": {
+    "postcodes": 342,
+    "wholly": 295,
+    "share": 86.3,
+    "people": 1777698,
+    "people_split": 452596,
+    "people_split_pct": 25.5
+   },
+   "WA": {
+    "postcodes": 385,
+    "wholly": 348,
+    "share": 90.4,
+    "people": 2650992,
+    "people_split": 740665,
+    "people_split_pct": 27.9
+   },
+   "TAS": {
+    "postcodes": 115,
+    "wholly": 88,
+    "share": 76.5,
+    "people": 555974,
+    "people_split": 225302,
+    "people_split_pct": 40.5
+   },
+   "NT": {
+    "postcodes": 35,
+    "wholly": 30,
+    "share": 85.7,
+    "people": 228918,
+    "people_split": 66164,
+    "people_split_pct": 28.9
+   },
+   "ACT": {
+    "postcodes": 26,
+    "wholly": 19,
+    "share": 73.1,
+    "people": 453764,
+    "people_split": 117551,
+    "people_split_pct": 25.9
+   }
+  },
+  "most_split": [
+   {
+    "pc": "2765",
+    "state": "NSW",
+    "persons": 45591,
+    "seats": [
+     "Greenway 49.4%",
+     "Chifley 36.3%",
+     "Macquarie 8.6%",
+     "Lindsay 4.7%",
+     "Berowra 0.9%"
+    ]
+   },
+   {
+    "pc": "3030",
+    "state": "VIC",
+    "persons": 119173,
+    "seats": [
+     "Gellibrand 56.0%",
+     "Lalor 44.0%",
+     "Corio 0.0%",
+     "Hawke 0.0%"
+    ]
+   },
+   {
+    "pc": "2250",
+    "state": "NSW",
+    "persons": 71155,
+    "seats": [
+     "Robertson 73.3%",
+     "Dobell 26.5%",
+     "Hunter 0.2%",
+     "Macquarie 0.0%"
+    ]
+   },
+   {
+    "pc": "4053",
+    "state": "QLD",
+    "persons": 47569,
+    "seats": [
+     "Lilley 60.1%",
+     "Ryan 19.5%",
+     "Dickson 16.8%",
+     "Brisbane 3.6%"
+    ]
+   },
+   {
+    "pc": "3024",
+    "state": "VIC",
+    "persons": 33933,
+    "seats": [
+     "Lalor 99.2%",
+     "Gorton 0.7%",
+     "Hawke 0.0%",
+     "Corio 0.0%"
+    ]
+   },
+   {
+    "pc": "2580",
+    "state": "NSW",
+    "persons": 31496,
+    "seats": [
+     "Eden-Monaro 95.3%",
+     "Riverina 4.6%",
+     "Calare 0.1%",
+     "Whitlam 0.0%"
+    ]
+   },
+   {
+    "pc": "2330",
+    "state": "NSW",
+    "persons": 21465,
+    "seats": [
+     "Hunter 99.0%",
+     "New England 1.0%",
+     "Macquarie 0.0%",
+     "Calare 0.0%"
+    ]
+   },
+   {
+    "pc": "2787",
+    "state": "NSW",
+    "persons": 4612,
+    "seats": [
+     "Calare 99.9%",
+     "Hume 0.1%",
+     "Macquarie 0.0%",
+     "Riverina 0.0%"
+    ]
+   },
+   {
+    "pc": "3458",
+    "state": "VIC",
+    "persons": 2318,
+    "seats": [
+     "Ballarat 74.4%",
+     "Hawke 18.5%",
+     "McEwen 4.7%",
+     "Bendigo 2.4%"
+    ]
+   },
+   {
+    "pc": "3029",
+    "state": "VIC",
+    "persons": 129883,
+    "seats": [
+     "Lalor 72.1%",
+     "Gellibrand 27.0%",
+     "Gorton 0.9%"
+    ]
+   },
+   {
+    "pc": "3977",
+    "state": "VIC",
+    "persons": 117171,
+    "seats": [
+     "Holt 77.8%",
+     "Dunkley 11.4%",
+     "Bruce 10.9%"
+    ]
+   },
+   {
+    "pc": "2170",
+    "state": "NSW",
+    "persons": 114501,
+    "seats": [
+     "Fowler 48.2%",
+     "Werriwa 38.6%",
+     "Hughes 13.2%"
+    ]
+   }
+  ],
+  "three_way": [
+   {
+    "pc": "2148",
+    "state": "NSW",
+    "persons": 67430,
+    "seats": [
+     {
+      "code": "128",
+      "name": "McMahon",
+      "persons": 38476,
+      "pct": 57.1
+     },
+     {
+      "code": "108",
+      "name": "Chifley",
+      "persons": 15364,
+      "pct": 22.8
+     },
+     {
+      "code": "118",
+      "name": "Greenway",
+      "persons": 13590,
+      "pct": 20.2
+     }
+    ]
+   },
+   {
+    "pc": "4211",
+    "state": "QLD",
+    "persons": 62438,
+    "seats": [
+     {
+      "code": "323",
+      "name": "Moncrieff",
+      "persons": 35580,
+      "pct": 57
+     },
+     {
+      "code": "308",
+      "name": "Fadden",
+      "persons": 17386,
+      "pct": 27.8
+     },
+     {
+      "code": "330",
+      "name": "Wright",
+      "persons": 9472,
+      "pct": 15.2
+     }
+    ]
+   },
+   {
+    "pc": "4503",
+    "state": "QLD",
+    "persons": 52380,
+    "seats": [
+     {
+      "code": "307",
+      "name": "Dickson",
+      "persons": 26075,
+      "pct": 49.8
+     },
+     {
+      "code": "320",
+      "name": "Longman",
+      "persons": 14044,
+      "pct": 26.8
+     },
+     {
+      "code": "326",
+      "name": "Petrie",
+      "persons": 12261,
+      "pct": 23.4
+     }
+    ]
+   },
+   {
+    "pc": "2196",
+    "state": "NSW",
+    "persons": 33700,
+    "seats": [
+     {
+      "code": "143",
+      "name": "Watson",
+      "persons": 15533,
+      "pct": 46.1
+     },
+     {
+      "code": "101",
+      "name": "Banks",
+      "persons": 10472,
+      "pct": 31.1
+     },
+     {
+      "code": "102",
+      "name": "Barton",
+      "persons": 7695,
+      "pct": 22.8
+     }
+    ]
+   },
+   {
+    "pc": "2065",
+    "state": "NSW",
+    "persons": 31710,
+    "seats": [
+     {
+      "code": "142",
+      "name": "Warringah",
+      "persons": 13092,
+      "pct": 41.3
+     },
+     {
+      "code": "106",
+      "name": "Bradfield",
+      "persons": 10502,
+      "pct": 33.1
+     },
+     {
+      "code": "103",
+      "name": "Bennelong",
+      "persons": 8116,
+      "pct": 25.6
+     }
+    ]
+   },
+   {
+    "pc": "3083",
+    "state": "VIC",
+    "persons": 31509,
+    "seats": [
+     {
+      "code": "224",
+      "name": "Jagajaga",
+      "persons": 12998,
+      "pct": 41.3
+     },
+     {
+      "code": "236",
+      "name": "Scullin",
+      "persons": 10454,
+      "pct": 33.2
+     },
+     {
+      "code": "208",
+      "name": "Cooper",
+      "persons": 8057,
+      "pct": 25.6
+     }
+    ]
+   },
+   {
+    "pc": "4121",
+    "state": "QLD",
+    "persons": 26069,
+    "seats": [
+     {
+      "code": "324",
+      "name": "Moreton",
+      "persons": 11051,
+      "pct": 42.4
+     },
+     {
+      "code": "313",
+      "name": "Griffith",
+      "persons": 11042,
+      "pct": 42.4
+     },
+     {
+      "code": "302",
+      "name": "Bonner",
+      "persons": 3976,
+      "pct": 15.3
+     }
+    ]
+   },
+   {
+    "pc": "4210",
+    "state": "QLD",
+    "persons": 22649,
+    "seats": [
+     {
+      "code": "330",
+      "name": "Wright",
+      "persons": 9927,
+      "pct": 43.8
+     },
+     {
+      "code": "308",
+      "name": "Fadden",
+      "persons": 9089,
+      "pct": 40.1
+     },
+     {
+      "code": "312",
+      "name": "Forde",
+      "persons": 3633,
+      "pct": 16
+     }
+    ]
+   },
+   {
+    "pc": "3181",
+    "state": "VIC",
+    "persons": 19613,
+    "seats": [
+     {
+      "code": "228",
+      "name": "Macnamara",
+      "persons": 7437,
+      "pct": 37.9
+     },
+     {
+      "code": "232",
+      "name": "Melbourne",
+      "persons": 6375,
+      "pct": 32.5
+     },
+     {
+      "code": "225",
+      "name": "Kooyong",
+      "persons": 5801,
+      "pct": 29.6
+     }
+    ]
+   },
+   {
+    "pc": "5038",
+    "state": "SA",
+    "persons": 17378,
+    "seats": [
+     {
+      "code": "403",
+      "name": "Boothby",
+      "persons": 8592,
+      "pct": 49.4
+     },
+     {
+      "code": "405",
+      "name": "Hindmarsh",
+      "persons": 5626,
+      "pct": 32.4
+     },
+     {
+      "code": "401",
+      "name": "Adelaide",
+      "persons": 3160,
+      "pct": 18.2
+     }
+    ]
+   }
+  ]
+ },
+ "state": {
+  "set": "au-sed-2025",
+  "postcodes": 2657,
+  "wholly": 1728,
+  "share": 65,
+  "people": 25365506,
+  "people_split": 15854517,
+  "people_split_pct": 62.5,
+  "three_or_more": 220,
+  "by_state": {
+   "NSW": {
+    "postcodes": 622,
+    "wholly": 356,
+    "share": 57.2,
+    "people": 8058541,
+    "people_split": 5250089,
+    "people_split_pct": 65.1
+   },
+   "VIC": {
+    "postcodes": 694,
+    "wholly": 451,
+    "share": 65,
+    "people": 6493831,
+    "people_split": 3627186,
+    "people_split_pct": 55.9
+   },
+   "QLD": {
+    "postcodes": 434,
+    "wholly": 258,
+    "share": 59.4,
+    "people": 5141003,
+    "people_split": 3785828,
+    "people_split_pct": 73.6
+   },
+   "SA": {
+    "postcodes": 342,
+    "wholly": 237,
+    "share": 69.3,
+    "people": 1777698,
+    "people_split": 959302,
+    "people_split_pct": 54
+   },
+   "WA": {
+    "postcodes": 385,
+    "wholly": 294,
+    "share": 76.4,
+    "people": 2650992,
+    "people_split": 1713225,
+    "people_split_pct": 64.6
+   },
+   "TAS": {
+    "postcodes": 115,
+    "wholly": 87,
+    "share": 75.7,
+    "people": 555974,
+    "people_split": 231045,
+    "people_split_pct": 41.6
+   },
+   "NT": {
+    "postcodes": 35,
+    "wholly": 21,
+    "share": 60,
+    "people": 228918,
+    "people_split": 193444,
+    "people_split_pct": 84.5
+   },
+   "ACT": {
+    "postcodes": 26,
+    "wholly": 20,
+    "share": 76.9,
+    "people": 453764,
+    "people_split": 94398,
+    "people_split_pct": 20.8
+   }
+  },
+  "most_split": [
+   {
+    "pc": "0822",
+    "state": "NT",
+    "persons": 25260,
+    "seats": [
+     "Arafura 31.2%",
+     "Daly 24.5%",
+     "Mulka 19.8%",
+     "Arnhem 11.1%",
+     "Goyder 10.6%",
+     "Nelson 2.8%",
+     "Fong Lim 0.1%",
+     "Katherine 0.0%"
+    ]
+   },
+   {
+    "pc": "4306",
+    "state": "QLD",
+    "persons": 44006,
+    "seats": [
+     "Ipswich West 38.7%",
+     "Ipswich 19.1%",
+     "Moggill 13.7%",
+     "Lockyer 11.3%",
+     "Bundamba 8.9%",
+     "Scenic Rim 7.0%",
+     "Nanango 1.2%"
+    ]
+   },
+   {
+    "pc": "4871",
+    "state": "QLD",
+    "persons": 10782,
+    "seats": [
+     "Hill 36.7%",
+     "Mulgrave 35.0%",
+     "Cook 18.9%",
+     "Traeger 8.7%",
+     "Gregory 0.4%",
+     "Cairns 0.2%",
+     "Barron River 0.0%"
+    ]
+   },
+   {
+    "pc": "0810",
+    "state": "NT",
+    "persons": 34268,
+    "seats": [
+     "Casuarina 29.4%",
+     "Nightcliff 26.9%",
+     "Johnston 24.7%",
+     "Wanguri 10.7%",
+     "Sanderson 5.9%",
+     "Fannie Bay 2.4%"
+    ]
+   },
+   {
+    "pc": "2170",
+    "state": "NSW",
+    "persons": 114501,
+    "seats": [
+     "Holsworthy 47.8%",
+     "Liverpool 24.3%",
+     "Leppington 11.2%",
+     "Macquarie Fields 9.2%",
+     "Cabramatta 7.5%"
+    ]
+   },
+   {
+    "pc": "2250",
+    "state": "NSW",
+    "persons": 71155,
+    "seats": [
+     "Gosford 53.1%",
+     "The Entrance 30.3%",
+     "Terrigal 16.3%",
+     "Cessnock 0.2%",
+     "Hawkesbury 0.0%"
+    ]
+   },
+   {
+    "pc": "4211",
+    "state": "QLD",
+    "persons": 62438,
+    "seats": [
+     "Gaven 76.9%",
+     "Theodore 11.1%",
+     "Mudgeeraba 9.6%",
+     "Scenic Rim 1.4%",
+     "Surfers Paradise 1.0%"
+    ]
+   },
+   {
+    "pc": "3551",
+    "state": "VIC",
+    "persons": 35531,
+    "seats": [
+     "Bendigo East 76.3%",
+     "Bendigo West 20.4%",
+     "Ripon 1.7%",
+     "Euroa 1.5%",
+     "Macedon 0.0%"
+    ]
+   },
+   {
+    "pc": "4352",
+    "state": "QLD",
+    "persons": 31093,
+    "seats": [
+     "Condamine 43.5%",
+     "Toowoomba North 37.5%",
+     "Lockyer 14.9%",
+     "Southern Downs 2.6%",
+     "Nanango 1.4%"
+    ]
+   },
+   {
+    "pc": "4702",
+    "state": "QLD",
+    "persons": 29884,
+    "seats": [
+     "Rockhampton 44.6%",
+     "Mirani 22.2%",
+     "Keppel 15.0%",
+     "Gregory 12.0%",
+     "Callide 6.2%"
+    ]
+   },
+   {
+    "pc": "4051",
+    "state": "QLD",
+    "persons": 29632,
+    "seats": [
+     "Stafford 53.3%",
+     "Ferny Grove 32.4%",
+     "Everton 11.8%",
+     "Cooper 2.3%",
+     "Clayfield 0.2%"
+    ]
+   },
+   {
+    "pc": "2322",
+    "state": "NSW",
+    "persons": 24395,
+    "seats": [
+     "Maitland 75.0%",
+     "Wallsend 22.1%",
+     "Port Stephens 1.1%",
+     "Cessnock 1.1%",
+     "Newcastle 0.6%"
+    ]
+   }
+  ],
+  "three_way": [
+   {
+    "pc": "2570",
+    "state": "NSW",
+    "persons": 63694,
+    "seats": [
+     {
+      "code": "10013",
+      "name": "Camden",
+      "persons": 33236,
+      "pct": 52.2
+     },
+     {
+      "code": "10003",
+      "name": "Badgerys Creek",
+      "persons": 20386,
+      "pct": 32
+     },
+     {
+      "code": "10091",
+      "name": "Wollondilly",
+      "persons": 10072,
+      "pct": 15.8
+     }
+    ]
+   },
+   {
+    "pc": "2153",
+    "state": "NSW",
+    "persons": 62543,
+    "seats": [
+     {
+      "code": "10016",
+      "name": "Castle Hill",
+      "persons": 24705,
+      "pct": 39.5
+     },
+     {
+      "code": "10039",
+      "name": "Kellyville",
+      "persons": 23736,
+      "pct": 38
+     },
+     {
+      "code": "10090",
+      "name": "Winston Hills",
+      "persons": 14102,
+      "pct": 22.5
+     }
+    ]
+   },
+   {
+    "pc": "6155",
+    "state": "WA",
+    "persons": 53695,
+    "seats": [
+     {
+      "code": "50052",
+      "name": "Southern River",
+      "persons": 19244,
+      "pct": 35.8
+     },
+     {
+      "code": "50046",
+      "name": "Riverton",
+      "persons": 19235,
+      "pct": 35.8
+     },
+     {
+      "code": "50026",
+      "name": "Jandakot",
+      "persons": 15216,
+      "pct": 28.3
+     }
+    ]
+   },
+   {
+    "pc": "2765",
+    "state": "NSW",
+    "persons": 45591,
+    "seats": [
+     {
+      "code": "10047",
+      "name": "Londonderry",
+      "persons": 18547,
+      "pct": 40.7
+     },
+     {
+      "code": "10033",
+      "name": "Hawkesbury",
+      "persons": 14582,
+      "pct": 32
+     },
+     {
+      "code": "10070",
+      "name": "Riverstone",
+      "persons": 12462,
+      "pct": 27.3
+     }
+    ]
+   },
+   {
+    "pc": "6061",
+    "state": "WA",
+    "persons": 41730,
+    "seats": [
+     {
+      "code": "50024",
+      "name": "Girrawheen",
+      "persons": 21051,
+      "pct": 50.4
+     },
+     {
+      "code": "50039",
+      "name": "Morley",
+      "persons": 13645,
+      "pct": 32.7
+     },
+     {
+      "code": "50003",
+      "name": "Balcatta",
+      "persons": 7034,
+      "pct": 16.9
+     }
+    ]
+   },
+   {
+    "pc": "2065",
+    "state": "NSW",
+    "persons": 31710,
+    "seats": [
+     {
+      "code": "10059",
+      "name": "North Shore",
+      "persons": 13225,
+      "pct": 41.7
+     },
+     {
+      "code": "10089",
+      "name": "Willoughby",
+      "persons": 11731,
+      "pct": 37
+     },
+     {
+      "code": "10043",
+      "name": "Lane Cove",
+      "persons": 6754,
+      "pct": 21.3
+     }
+    ]
+   },
+   {
+    "pc": "3038",
+    "state": "VIC",
+    "persons": 26718,
+    "seats": [
+     {
+      "code": "28107",
+      "name": "Sydenham",
+      "persons": 11574,
+      "pct": 43.3
+     },
+     {
+      "code": "27907",
+      "name": "St Albans",
+      "persons": 9879,
+      "pct": 37
+     },
+     {
+      "code": "26107",
+      "name": "Niddrie",
+      "persons": 5265,
+      "pct": 19.7
+     }
+    ]
+   },
+   {
+    "pc": "3192",
+    "state": "VIC",
+    "persons": 24118,
+    "seats": [
+     {
+      "code": "21905",
+      "name": "Clarinda",
+      "persons": 8536,
+      "pct": 35.4
+     },
+     {
+      "code": "20906",
+      "name": "Bentleigh",
+      "persons": 7996,
+      "pct": 33.2
+     },
+     {
+      "code": "27506",
+      "name": "Sandringham",
+      "persons": 7586,
+      "pct": 31.5
+     }
+    ]
+   },
+   {
+    "pc": "4227",
+    "state": "QLD",
+    "persons": 23910,
+    "seats": [
+     {
+      "code": "30012",
+      "name": "Burleigh",
+      "persons": 10894,
+      "pct": 45.6
+     },
+     {
+      "code": "30059",
+      "name": "Mudgeeraba",
+      "persons": 7404,
+      "pct": 31
+     },
+     {
+      "code": "30053",
+      "name": "Mermaid Beach",
+      "persons": 5612,
+      "pct": 23.5
+     }
+    ]
+   },
+   {
+    "pc": "4133",
+    "state": "QLD",
+    "persons": 22420,
+    "seats": [
+     {
+      "code": "30091",
+      "name": "Waterford",
+      "persons": 13534,
+      "pct": 60.4
+     },
+     {
+      "code": "30046",
+      "name": "Macalister",
+      "persons": 4732,
+      "pct": 21.1
+     },
+     {
+      "code": "30044",
+      "name": "Logan",
+      "persons": 4154,
+      "pct": 18.5
+     }
+    ]
+   }
+  ]
+ }
+}
